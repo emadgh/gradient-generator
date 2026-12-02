@@ -19,7 +19,7 @@ Open http://localhost:8080. The development server requires Python 3; Node.js 18
 ## Features
 
 - **Mesh gradient generator:** up to 32 draggable color points with individual color, radius, strength, softness and flow distortion.
-- **Multi-stop gradients:** mesh/freeform, linear, radial and conic modes.
+- **Multi-stop gradients:** mesh/freeform, linear, radial and solid modes.
 - **Procedural texture generator:** film grain, organic noise, paper, clouds, fibers, dither, halftone, grid, scanlines, crosshatch, waves, speckles and scratches.
 - **Layered texture editor:** up to 12 layers, opacity, blend modes, adjustable parameters, ordering and seed-based regeneration.
 - **Color palette tools:** built-in presets and random palette generation.
